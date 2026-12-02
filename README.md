@@ -80,6 +80,7 @@ https://github.com/user-attachments/assets/e583588d-0f23-475c-a49a-fe53c9bf16ea
 - [mermaid-markdown-wrap](https://github.com/sugurutakahashi-1234/mermaid-markdown-wrap) ![npm downloads](https://img.shields.io/npm/dm/mermaid-markdown-wrap?logo=npm&color=CB3837)
 - [issue-linker](https://github.com/sugurutakahashi-1234/issue-linker) ![npm downloads](https://img.shields.io/npm/dm/issue-linker?logo=npm&color=CB3837)
 - [readme-i18n-sentinel](https://github.com/sugurutakahashi-1234/readme-i18n-sentinel) ![npm downloads](https://img.shields.io/npm/dm/readme-i18n-sentinel?logo=npm&color=CB3837)
+- [timetree-to-ics](https://github.com/sugurutakahashi-1234/timetree-to-ics) ![npm downloads](https://img.shields.io/npm/dm/timetree-to-ics?logo=npm&color=CB3837)
 
 ## 🔗 Links
 
