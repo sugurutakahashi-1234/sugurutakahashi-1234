@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Suguru Takahashi&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 76, Total Commits  : 19103, Total PRs: 451, Merged PRs Percentage: 95.79, Total Issues: 900, Contributed to (last year): 25, Contributed to (all time): 28</desc>
+        <desc id="descId">Total Stars Earned: 76, Total Commits  : 19107, Total PRs: 451, Merged PRs Percentage: 95.79, Total Issues: 900, Contributed to (last year): 25, Contributed to (all time): 28</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 48.30664067049984;
+        stroke-dashoffset: 48.306640464533544;
       }
     }
   
